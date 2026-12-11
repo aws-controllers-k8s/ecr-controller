@@ -4,8 +4,8 @@ github.com/aws-controllers-k8s/iam-controller v1.9.0 h1:U3Qn8VMMl5ChxCPhGQvR9O67
 github.com/aws-controllers-k8s/iam-controller v1.9.0/go.mod h1:/zRo7dH73DS6b/QXbAu5PBvJLSRvRMRcg7hXoVwAqQs=
 github.com/aws-controllers-k8s/kms-controller v1.5.0 h1:VgZbNYW+nHQJF8nr3ZLgHoAC+JDpnygnfVcyz29HHyU=
 github.com/aws-controllers-k8s/kms-controller v1.5.0/go.mod h1:7x7QW+WLFP/JjMlcIP0sHtFd2dDNzpZm56rQvHCFya8=
-github.com/aws-controllers-k8s/runtime v0.68.0 h1:nW/KO1fY9fQ6feU1xAQw3Hh8W4y3Op0iKEaH2ZjC9sA=
-github.com/aws-controllers-k8s/runtime v0.68.0/go.mod h1:Z4vq5ausUjhf26OZpE18vjv0fAVSw1OfrtY2Es4jK74=
+github.com/aws-controllers-k8s/runtime v0.69.0 h1:262xQ3bCV7Mol9WnURKsr6/Jn2n6P+Y0XkZc5kgvYmY=
+github.com/aws-controllers-k8s/runtime v0.69.0/go.mod h1:Z4vq5ausUjhf26OZpE18vjv0fAVSw1OfrtY2Es4jK74=
 github.com/aws-controllers-k8s/secretsmanager-controller v1.6.1 h1:q1s2ilhqZWnWmcXVlcyp+W13xrAHYY4fubTPXtHzNYY=
 github.com/aws-controllers-k8s/secretsmanager-controller v1.6.1/go.mod h1:rZA8xEnLei/6PfsozoBNTW30sWy6UNwMA4nIJR26KaA=
 github.com/aws/aws-sdk-go-v2 v1.41.0 h1:tNvqh1s+v0vFYdA1xq0aOJH+Y5cRyZ5upu6roPgPKd4=
